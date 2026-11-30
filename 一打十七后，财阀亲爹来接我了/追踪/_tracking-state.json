@@ -19,6 +19,25 @@
       ],
       "state": "按名单回电话保预约"
     },
+    "王秀芬": {
+      "abilities_resources": [
+        "锁着原主身份证和户口本的铁皮饼干盒"
+      ],
+      "goal": "等女儿服软",
+      "identity": "原主的妈（养母），菜市场摆摊",
+      "knowledge": [
+        "只知女儿打架又得奖"
+      ],
+      "location": "临江老城区家中",
+      "open_threads": [
+        "会来学校闹"
+      ],
+      "relationships": [
+        "白金戈：-70",
+        "白耀祖：偏心儿子"
+      ],
+      "state": "第一次被女儿制住、往后退，断她生活费"
+    },
     "白金戈": {
       "abilities_resources": [
         "偏爱系统Lv2：心声、风险扫描剩2次、贵气红利；偏爱值12150；美貌点存7",
@@ -30,10 +49,11 @@
         "澜庭长女项链",
         "立约一、立约二",
         "稚颜（原老周诊所，有证）",
-        "镜头红利（上镜不掉分、停留翻倍）"
+        "镜头红利（上镜不掉分、停留翻倍）",
+        "医美·精通卡（看脸看项目看价格看坑）"
       ],
       "goal": "查幕后，保客户，冲百万",
-      "identity": "魂穿的28岁医美操盘手，身体是19岁临大会计系大一原主",
+      "identity": "重生的白金戈，临大会计系大一，带着上辈子19到21岁的记忆",
       "knowledge": [
         "原主全部记忆含未来结局",
         "局是陆子昂雇的"
@@ -58,25 +78,6 @@
         "温婉之：周末回家吃饭"
       ],
       "state": "直播间被封七天，视频爆粉一百六十万，心态硬"
-    },
-    "王秀芬": {
-      "abilities_resources": [
-        "锁着原主身份证和户口本的铁皮饼干盒"
-      ],
-      "goal": "等女儿服软",
-      "identity": "原主的妈（养母），菜市场摆摊",
-      "knowledge": [
-        "只知女儿打架又得奖"
-      ],
-      "location": "临江老城区家中",
-      "open_threads": [
-        "会来学校闹"
-      ],
-      "relationships": [
-        "白金戈：-70",
-        "白耀祖：偏心儿子"
-      ],
-      "state": "第一次被女儿制住、往后退，断她生活费"
     },
     "程野": {
       "abilities_resources": [
@@ -368,7 +369,7 @@
   "imported_through_chapter": 0,
   "last_committed_chapter": 18,
   "schema_version": 4,
-  "state_revision": 18,
+  "state_revision": 21,
   "timeline": {
     "E001": {
       "characters": [
@@ -379,8 +380,8 @@
       ],
       "first_recorded_chapter": 1,
       "id": "E001",
-      "objective_fact": "28岁医美操盘手白金戈魂穿进19岁原主身体；偏偏绑定，新手大礼包（散打卡精通、心声卡3次、美貌点3）；在B栋西侧楼梯一打十七，对方先动手且在监控下；陆子昂雇赵婧瑶等十七人一人两百",
-      "reader_knowledge": "读者知道她是魂穿、有系统、知道原主未来，知道局是陆子昂买的；围观者只当她早看穿了",
+      "objective_fact": "白金戈重生回19岁这一天（上辈子她在这里跪下，被陆子昂骗，21岁死在出租屋）；偏偏绑定，新手礼包散打卡精通、心声卡3次、美貌点3；她在B栋西侧楼梯一打十七，对方先动手且在监控下；陆子昂雇赵婧瑶等十七人一人两百",
+      "reader_knowledge": "读者知道她是重生、有系统、记得上辈子，知道局是陆子昂买的；围观者只当她早看穿了",
       "reveal_chapter": 1,
       "reveal_status": "部分揭示",
       "story_time": "9月22日（周一）12:20-12:40",
@@ -422,7 +423,7 @@
       ],
       "first_recorded_chapter": 2,
       "id": "E004",
-      "objective_fact": "王秀芬来电被顶回；新手任务完成，福星彩一等奖号码（原主生日+406）确认，周四21:15开奖",
+      "objective_fact": "王秀芬来电被顶回；新手任务完成，奖医美·精通卡与福星彩一等奖号码（她生日+406，上辈子念过没买）确认，周四21:15开奖",
       "reader_knowledge": "读者知道她三天后能中头奖",
       "reveal_chapter": 2,
       "reveal_status": "已揭示",
@@ -727,12 +728,12 @@
   },
   "wordcount_records": {
     "1": {
-      "actual": 2594,
+      "actual": 2597,
       "author_range": {
         "max": 2600,
         "min": 2000
       },
-      "body_sha256": "a9e9ae4211b60764d1bd961175d38f3fbb9d7d71027db2e14af6a15ca81e953e",
+      "body_sha256": "724e5e730b33344f0d54be7630d1c6e75cbd5c3b072bdc18fd1b5afedb9b281b",
       "metric": "visible_chars_v1",
       "resolution": "within_user_band",
       "status": "internal_pass",
@@ -847,12 +848,12 @@
       "target": 2400
     },
     "2": {
-      "actual": 2580,
+      "actual": 2594,
       "author_range": {
         "max": 2600,
         "min": 2000
       },
-      "body_sha256": "f486dc800f4855bb4025e197152b69e7c980739bd7b36be199de784a6c3bc18b",
+      "body_sha256": "7d0f2f57e0c62336bac2c53ae66fed1347cf2071a7e480e9c2f96dab11ad9da1",
       "metric": "visible_chars_v1",
       "resolution": "within_user_band",
       "status": "internal_pass",
@@ -864,7 +865,7 @@
         "max": 2600,
         "min": 2000
       },
-      "body_sha256": "3d214b783fba264bfc2418b0f76a3fb1e65ab3bdd525cf453c9bf64881dbb2ac",
+      "body_sha256": "f22b28bdc1150d0ab139923bb7b0a63274e51529ecffd38c967fa86d832afe1b",
       "metric": "visible_chars_v1",
       "resolution": "within_user_band",
       "status": "internal_pass",

@@ -20,6 +20,14 @@
         "AP003"
       ],
       "revision": 3
+    },
+    "record:conversation-2026-11-30-paragraphs": {
+      "digest": "0637b8535c37ec5c5e5f3ab5b77395e0e612dcd2039b6d45ec191702c3af1e68",
+      "item_ids": [
+        "AP003",
+        "AP004"
+      ],
+      "revision": 4
     }
   },
   "items": {
@@ -94,9 +102,34 @@
         "value": null
       },
       "source": "explicit_user",
+      "status": "superseded",
+      "superseded_by": "AP004",
+      "updated_revision": 4
+    },
+    "AP004": {
+      "assertion": "网文正文一两句一段，读者怎么方便怎么来",
+      "confidence": "high",
+      "confirmation_count": 1,
+      "conflicts_with": [],
+      "created_revision": 4,
+      "evidence": [
+        {
+          "quote": "你可以一句两句成一段啊，因为我们写的还是网文……还是读者怎么方便怎么来",
+          "source_ref": "conversation:2026-11-30"
+        }
+      ],
+      "id": "AP004",
+      "importance": "high",
+      "kind": "prose_style",
+      "reason": "作者把一句一段放宽为一两句一段",
+      "scope": {
+        "level": "global",
+        "value": null
+      },
+      "source": "explicit_user",
       "status": "active",
       "superseded_by": null,
-      "updated_revision": 3
+      "updated_revision": 4
     }
   },
   "journal": [
@@ -123,9 +156,17 @@
         "新增 AP003（active）：网文正文一段话不要太多，基本一句一段，读者看着不累"
       ],
       "transaction_id": "record:conversation-2026-11-25-short-paragraphs"
+    },
+    {
+      "committed_at": "2026-11-30T00:00:04+00:00",
+      "revision": 4,
+      "summaries": [
+        "用 AP004 替代 AP003：网文正文一两句一段，读者怎么方便怎么来"
+      ],
+      "transaction_id": "record:conversation-2026-11-30-paragraphs"
     }
   ],
-  "next_item_number": 4,
+  "next_item_number": 5,
   "schema_version": 1,
-  "state_revision": 3
+  "state_revision": 4
 }
