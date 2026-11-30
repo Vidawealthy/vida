@@ -369,7 +369,7 @@
   "imported_through_chapter": 0,
   "last_committed_chapter": 18,
   "schema_version": 4,
-  "state_revision": 21,
+  "state_revision": 24,
   "timeline": {
     "E001": {
       "characters": [
@@ -728,12 +728,12 @@
   },
   "wordcount_records": {
     "1": {
-      "actual": 2597,
+      "actual": 2586,
       "author_range": {
         "max": 2600,
         "min": 2000
       },
-      "body_sha256": "724e5e730b33344f0d54be7630d1c6e75cbd5c3b072bdc18fd1b5afedb9b281b",
+      "body_sha256": "ba971eabd53db16dd4f18385d710314a0055ff667b51d9a870f34b3d7aebf27b",
       "metric": "visible_chars_v1",
       "resolution": "within_user_band",
       "status": "internal_pass",
@@ -853,19 +853,19 @@
         "max": 2600,
         "min": 2000
       },
-      "body_sha256": "7d0f2f57e0c62336bac2c53ae66fed1347cf2071a7e480e9c2f96dab11ad9da1",
+      "body_sha256": "d4f4fab264c98e3a82c569a69a42835c22246e5f11105767fa1116b93a60f2d9",
       "metric": "visible_chars_v1",
       "resolution": "within_user_band",
       "status": "internal_pass",
       "target": 2500
     },
     "3": {
-      "actual": 2596,
+      "actual": 2592,
       "author_range": {
         "max": 2600,
         "min": 2000
       },
-      "body_sha256": "f22b28bdc1150d0ab139923bb7b0a63274e51529ecffd38c967fa86d832afe1b",
+      "body_sha256": "272e6d2a92344aa284a04a721ac357eb9f9eb83ba3519d1b96765a9c1e6f90d0",
       "metric": "visible_chars_v1",
       "resolution": "within_user_band",
       "status": "internal_pass",

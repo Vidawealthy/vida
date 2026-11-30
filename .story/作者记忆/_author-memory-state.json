@@ -21,6 +21,20 @@
       ],
       "revision": 3
     },
+    "record:conversation-2026-11-30-ap-plain": {
+      "digest": "3e1f715c78d65c41591bc81a953eb8a9cdadd6a4a2803e144844a276b37676d8",
+      "item_ids": [
+        "AP005"
+      ],
+      "revision": 5
+    },
+    "record:conversation-2026-11-30-ap-scene2": {
+      "digest": "bab5d07fadb3555a2223012802a583032e870942d77e4b67b76a15f07f82d0a4",
+      "item_ids": [
+        "AP006"
+      ],
+      "revision": 6
+    },
     "record:conversation-2026-11-30-paragraphs": {
       "digest": "0637b8535c37ec5c5e5f3ab5b77395e0e612dcd2039b6d45ec191702c3af1e68",
       "item_ids": [
@@ -130,6 +144,56 @@
       "status": "active",
       "superseded_by": null,
       "updated_revision": 4
+    },
+    "AP005": {
+      "assertion": "描写用大家平常说话的词，不用小众冷门的说法（说眼睛不说眼皮）",
+      "confidence": "high",
+      "confirmation_count": 1,
+      "conflicts_with": [],
+      "created_revision": 5,
+      "evidence": [
+        {
+          "quote": "很多地方你用的都是比较小众的描述……正常人都会说是眼睛吧，不会说眼皮",
+          "source_ref": "conversation:2026-11-30"
+        }
+      ],
+      "id": "AP005",
+      "importance": "high",
+      "kind": "prose_style",
+      "reason": "作者明确说以后都要这样，两点一定要改",
+      "scope": {
+        "level": "global",
+        "value": null
+      },
+      "source": "explicit_user",
+      "status": "active",
+      "superseded_by": null,
+      "updated_revision": 5
+    },
+    "AP006": {
+      "assertion": "少写陈述句，写有画面感的镜头：动作、物件、声音、旁人反应",
+      "confidence": "high",
+      "confirmation_count": 1,
+      "conflicts_with": [],
+      "created_revision": 6,
+      "evidence": [
+        {
+          "quote": "以后千万不要再写这种陈述句了，把之后的陈述句都改成有画面感的句子",
+          "source_ref": "conversation:2026-11-30"
+        }
+      ],
+      "id": "AP006",
+      "importance": "high",
+      "kind": "prose_style",
+      "reason": "作者说这是最重要的一点；回忆和交代背景也要写成小场景",
+      "scope": {
+        "level": "global",
+        "value": null
+      },
+      "source": "explicit_user",
+      "status": "active",
+      "superseded_by": null,
+      "updated_revision": 6
     }
   },
   "journal": [
@@ -164,9 +228,25 @@
         "用 AP004 替代 AP003：网文正文一两句一段，读者怎么方便怎么来"
       ],
       "transaction_id": "record:conversation-2026-11-30-paragraphs"
+    },
+    {
+      "committed_at": "2026-11-30T06:28:04+00:00",
+      "revision": 5,
+      "summaries": [
+        "新增 AP005（active）：描写用大家平常说话的词，不用小众冷门的说法（说眼睛不说眼皮）"
+      ],
+      "transaction_id": "record:conversation-2026-11-30-ap-plain"
+    },
+    {
+      "committed_at": "2026-11-30T06:28:08+00:00",
+      "revision": 6,
+      "summaries": [
+        "新增 AP006（active）：少写陈述句，写有画面感的镜头：动作、物件、声音、旁人反应"
+      ],
+      "transaction_id": "record:conversation-2026-11-30-ap-scene2"
     }
   ],
-  "next_item_number": 5,
+  "next_item_number": 7,
   "schema_version": 1,
-  "state_revision": 4
+  "state_revision": 6
 }
