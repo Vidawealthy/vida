@@ -3,7 +3,7 @@
 
   python3 footage.py search WORK_DIR mixkit flowers,cherry-blossom,lotus [--pages 2]
   python3 footage.py search WORK_DIR coverr "flower field,peony"
-  python3 footage.py sheets WORK_DIR [--include "flower,blossom"] [--exclude "tree,forest"]  # numbered contact sheets
+  python3 footage.py sheets WORK_DIR [--include "flower,blossom"] [--exclude "tree,forest"] [--allow sea,ocean] [--site coverr]
   python3 footage.py get WORK_DIR CLIPS_DIR k12440 k48889 c17 ...        # k = Mixkit id, c = Coverr index
 
 The catalog lives in WORK_DIR/catalog.json, thumbnails in WORK_DIR/thumbs, sheets in WORK_DIR/sheets.
@@ -72,8 +72,11 @@ def search(a):
 def sheets(a):
     cat = load(a.work); td = os.path.join(a.work, 'thumbs'); sd = os.path.join(a.work, 'sheets')
     os.makedirs(td, exist_ok=True); os.makedirs(sd, exist_ok=True)
-    bad = re.compile(PEOPLE + (r'|\b(' + '|'.join(a.exclude.split(',')) + r')\b' if a.exclude else ''))
-    keys = [k for k, v in cat.items() if not bad.search(v['name'].replace('-', ' '))]
+    people = PEOPLE
+    for w in filter(None, a.allow.split(',')):  # e.g. --allow sea,ocean,beach for water themes
+        people = people.replace('|' + w + '|', '|')
+    bad = re.compile(people + (r'|\b(' + '|'.join(a.exclude.split(',')) + r')\b' if a.exclude else ''))
+    keys = [k for k, v in cat.items() if not bad.search(v['name'].replace('-', ' ')) and (not a.site or v['site'] == a.site)]
     if a.include:  # keep only names with one of these words (prefix match, e.g. "flower" hits "flowers")
         inc = re.compile(r'\b(' + '|'.join(a.include.split(',')) + r')')
         keys = [k for k in keys if inc.search(cat[k]['name'].replace('-', ' '))]
@@ -115,5 +118,7 @@ def get(a):
 ap = argparse.ArgumentParser(); sp = ap.add_subparsers(dest='cmd', required=True)
 s = sp.add_parser('search'); s.add_argument('work'); s.add_argument('site', choices=['mixkit', 'coverr']); s.add_argument('terms'); s.add_argument('--pages', type=int, default=2)
 s = sp.add_parser('sheets'); s.add_argument('work'); s.add_argument('--exclude', default=''); s.add_argument('--include', default='')
+s.add_argument('--allow', default='', help='words to drop from the built-in people/city filter, e.g. sea,ocean,beach')
+s.add_argument('--site', default='', choices=['', 'mixkit', 'coverr'])
 s = sp.add_parser('get'); s.add_argument('work'); s.add_argument('clips'); s.add_argument('keys', nargs='+')
 a = ap.parse_args(); dict(search=search, sheets=sheets, get=get)[a.cmd](a)
